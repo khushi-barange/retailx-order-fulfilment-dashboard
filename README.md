@@ -6,8 +6,6 @@ does late delivery actually cost the business in customer satisfaction?**
 Built end-to-end from raw e-commerce data to a decision-ready dashboard: cleaned and
 validated in Google Sheets, analyzed with SQL, visualized in Power BI.
 
-![Dashboard Overview](dashboard/screenshots/dashboard_overview.png)
-
 ---
 
 ## The Business Question
